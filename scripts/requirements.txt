@@ -1,5 +1,5 @@
 # Python dependencies for upstream tracking scripts
-gitpython>=3.1.0
+gitpython>=3.1.50
 
 # Development dependencies (for testing)
 # No additional dependencies needed - using built-in unittest
